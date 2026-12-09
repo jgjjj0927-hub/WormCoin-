@@ -1,0 +1,7 @@
+{
+  "name": "WormCoin",
+  "symbol": "WORM",
+  "description": "WormCoin — токен Worm Shadow экосистемы. 60% комьюнити, 40% команда.",
+  "image": "https://raw.githubusercontent.com/REPLACE_ME/wormcoin/main/logo.png",
+  "decimals": "9"
+}
